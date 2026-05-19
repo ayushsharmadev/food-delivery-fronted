@@ -1,5 +1,5 @@
 import { useCreateMyUser } from "@/api/MyUserApi";
-import { useAuth0 } from "@auth0/auth0-react";
+import { useAuth0 } from "@/auth/LocalAuth";
 import { useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 

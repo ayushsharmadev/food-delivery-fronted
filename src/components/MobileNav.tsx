@@ -8,7 +8,7 @@ import {
 } from "./ui/sheet";
 import { Separator } from "./ui/separator";
 import { Button } from "./ui/button";
-import { useAuth0 } from "@auth0/auth0-react";
+import { useAuth0 } from "@/auth/LocalAuth";
 import MobileNavLinks from "./MobileNavLinks";
 
 const MobileNav = () => {

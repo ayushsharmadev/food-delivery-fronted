@@ -1,9 +1,9 @@
 import { Order } from "@/types";
-import { useAuth0 } from "@auth0/auth0-react";
+import { useAuth0 } from "@/auth/LocalAuth";
 import { useMutation, useQuery } from "react-query";
 import { toast } from "sonner";
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:7000";
 
 export const useGetMyOrders = () => {
   const { getAccessTokenSilently } = useAuth0();

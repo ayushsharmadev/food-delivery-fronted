@@ -8,6 +8,7 @@ import ManageRestaurantPage from "./pages/ManageRestaurantPage";
 import SearchPage from "./pages/SearchPage";
 import DetailPage from "./pages/DetailPage";
 import OrderStatusPage from "./pages/OrderStatusPage";
+import LoginPage from "./pages/LoginPage";
 
 const AppRoutes = () => {
   return (
@@ -17,6 +18,14 @@ const AppRoutes = () => {
         element={
           <Layout showHero>
             <HomePage />
+          </Layout>
+        }
+      />
+      <Route
+        path="/login"
+        element={
+          <Layout showHero={false}>
+            <LoginPage />
           </Layout>
         }
       />
